@@ -101,3 +101,4 @@ The contact form currently uses a simple mailto approach. For a more professiona
 5. **Performance**: Check page load speed and animations
 
 Your portfolio is now GitHub Pages ready! 🎉
+
